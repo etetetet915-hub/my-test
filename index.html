@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light dark" />
+    <title>김양식 | 자기소개</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">본문으로 건너뛰기</a>
+
+    <header class="site-header" data-elevate-on-scroll>
+      <div class="container header-inner">
+        <div class="brand" aria-label="사이트 제목">
+          <span class="brand-mark" aria-hidden="true">K</span>
+          <div class="brand-text">
+            <strong class="brand-title">김양식</strong>
+            <span class="brand-subtitle">Software Developer</span>
+          </div>
+        </div>
+
+        <nav class="nav" aria-label="주요 섹션">
+          <a class="nav-link" href="#motivation">지원 동기</a>
+          <a class="nav-link" href="#strengths">장단점</a>
+          <a class="nav-link" href="#credo">생활신조</a>
+          <a class="nav-link" href="#experience">경험</a>
+          <a class="nav-link" href="#aspiration">포부</a>
+        </nav>
+
+        <div class="header-actions">
+          <button class="btn btn-ghost" type="button" id="themeToggle" aria-pressed="false">
+            테마: 시스템
+          </button>
+          <button class="btn btn-primary" type="button" id="copySummary">
+            10초 요약 복사
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main" class="site-main">
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">자기소개서</p>
+            <h1 class="hero-title">
+              사용자에게 <span class="accent">가치 있는 서비스</span>를 만들고 싶은 개발자
+            </h1>
+            <p class="hero-lead">
+              안녕하세요. 소프트웨어 개발자로서 사용자에게 가치 있는 서비스를 제공하고 싶은 김양식입니다.
+              대학에서 컴퓨터공학을 전공하며 기초를 다졌고, 졸업 후 2년간 스타트업에서 웹 개발을 담당했습니다.
+              빠르게 변화하는 환경에서 새로운 기술을 학습·적용하는 것을 즐기며, 특히 사용자 경험을 개선하는 해결책을
+              찾는 일을 좋아합니다.
+            </p>
+
+            <div class="hero-chips" aria-label="핵심 키워드">
+              <span class="chip">꾸준한 학습</span>
+              <span class="chip">협업·소통</span>
+              <span class="chip">문제 해결</span>
+              <span class="chip">UX 지향</span>
+              <span class="chip">풀스택 경험</span>
+            </div>
+
+            <div class="hero-cta">
+              <a class="btn btn-primary" href="#experience">경험 보기</a>
+              <a class="btn btn-ghost" href="#motivation">지원 동기 보기</a>
+            </div>
+
+            <p class="small muted">
+              팁: 상단의 <strong>테마</strong> 버튼으로 밝기/어둠을 바꿀 수 있고, 각 섹션은 접어서 읽을 수 있습니다.
+            </p>
+          </div>
+
+          <aside class="hero-card" aria-label="요약 카드">
+            <div class="card">
+              <h2 class="card-title">한 줄 소개</h2>
+              <p class="card-body">
+                기술은 사람을 위해 존재한다는 신념으로, 사용자 관점에서 문제를 정의하고 빠르게 검증하며 개선합니다.
+              </p>
+
+              <div class="divider" role="presentation"></div>
+
+              <dl class="facts" aria-label="핵심 사실">
+                <div class="fact">
+                  <dt>전공</dt>
+                  <dd>컴퓨터공학</dd>
+                </div>
+                <div class="fact">
+                  <dt>경력</dt>
+                  <dd>스타트업 웹 개발 2년</dd>
+                </div>
+                <div class="fact">
+                  <dt>관심</dt>
+                  <dd>UX 개선, 클라우드, MSA</dd>
+                </div>
+              </dl>
+
+              <div class="divider" role="presentation"></div>
+
+              <div class="summary-actions">
+                <button class="btn btn-ghost btn-block" type="button" data-scroll="#strengths">
+                  장단점으로 이동
+                </button>
+                <button class="btn btn-ghost btn-block" type="button" data-scroll="#aspiration">
+                  입사 후 포부로 이동
+                </button>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section container" id="motivation" aria-label="지원 동기 및 포부">
+        <header class="section-header">
+          <h2 class="section-title">지원 동기 및 포부</h2>
+          <p class="section-subtitle">빠르게 배우고, 사용자 경험을 더 낫게 만드는 개발을 지향합니다.</p>
+        </header>
+
+        <div class="accordion" data-accordion>
+          <button class="accordion-trigger" type="button" aria-expanded="true">
+            왜 지원했나요?
+            <span class="accordion-icon" aria-hidden="true"></span>
+          </button>
+          <div class="accordion-panel">
+            <p>
+              귀사는 혁신적인 기술력과 우수한 개발 문화로 업계에서 인정받고 있으며, 이러한 환경에서 저의 기술적 역량을
+              더욱 발전시키고 의미 있는 프로젝트에 기여하고 싶습니다.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section container" id="strengths" aria-label="성격의 장단점">
+        <header class="section-header">
+          <h2 class="section-title">성격의 장단점</h2>
+          <p class="section-subtitle">강점은 유지하고, 단점은 시스템으로 보완합니다.</p>
+        </header>
+
+        <div class="grid-2">
+          <article class="panel">
+            <h3 class="panel-title">장점</h3>
+            <ul class="list">
+              <li>
+                <strong>꾸준한 학습 의지</strong>
+                <span class="muted">새로운 기술 트렌드에 관심이 많아 온라인 강의·사이드 프로젝트로 꾸준히 학습합니다.</span>
+              </li>
+              <li>
+                <strong>협업과 소통</strong>
+                <span class="muted">개발·디자인·기획과 원활히 소통하며 공동 목표 달성을 중요하게 생각합니다.</span>
+              </li>
+              <li>
+                <strong>문제 해결 지향적</strong>
+                <span class="muted">복잡한 버그나 이슈에도 다양한 접근으로 해결책을 찾습니다.</span>
+              </li>
+            </ul>
+          </article>
+
+          <article class="panel">
+            <h3 class="panel-title">단점 (개선 노력)</h3>
+            <ul class="list">
+              <li>
+                <strong>완벽주의 성향</strong>
+                <span class="muted">
+                  코드 완성도에 지나치게 집착해 일정에 영향을 줄 수 있었습니다. 우선순위를 명확히 하고 적정 수준의
+                  완성도를 목표로 하며, 타임박싱과 리뷰 기준을 활용해 개선 중입니다.
+                </span>
+              </li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="section container" id="credo" aria-label="생활신조">
+        <header class="section-header">
+          <h2 class="section-title">생활신조</h2>
+          <p class="section-subtitle">“기술은 사람을 위해 존재한다”</p>
+        </header>
+
+        <blockquote class="quote">
+          <p>
+            개발자로서 항상 사용자의 관점에서 생각하려 노력합니다. 아무리 기술적으로 뛰어난 코드라도 실제 사용자에게 도움이
+            되지 않는다면 의미가 없다고 생각합니다. 사용자가 더 편리하고 효율적으로 업무를 처리할 수 있도록 돕는 것이
+            개발자의 사명이라고 믿습니다.
+          </p>
+        </blockquote>
+      </section>
+
+      <section class="section container" id="experience" aria-label="학창시절 경험 및 특이사항">
+        <header class="section-header">
+          <h2 class="section-title">학창시절 경험 및 특이사항</h2>
+          <p class="section-subtitle">리더십, 풀스택 경험, 멘토링을 통해 성장했습니다.</p>
+        </header>
+
+        <ol class="timeline" aria-label="경험 타임라인">
+          <li class="timeline-item">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="timeline-content">
+              <h3 class="timeline-title">교내 해커톤 우수상 — “지역 상권 활성화 앱”</h3>
+              <p class="muted">
+                대학교 3학년 때 교내 해커톤에서 5명 팀의 팀장으로 48시간 동안 React Native로 모바일 앱을 완성했고,
+                우수상을 수상했습니다.
+              </p>
+              <ul class="bullets">
+                <li>백엔드 API 설계부터 프론트엔드 구현까지 전 과정 참여</li>
+                <li>짧은 시간 내 역할 분배 및 일정 관리로 효율적인 협업 리딩</li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="timeline-item">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="timeline-content">
+              <h3 class="timeline-title">학회 활동 & 멘토링</h3>
+              <p class="muted">
+                대학교 4년간 학회에서 활동하며 후배들에게 프로그래밍을 가르치는 멘토링을 진행했습니다.
+                복잡한 개념을 쉽게 설명하는 능력을 기를 수 있었고, 이는 현재 코드 리뷰·기술 공유에 도움이 되고 있습니다.
+              </p>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <section class="section container" id="aspiration" aria-label="입사 후 포부">
+        <header class="section-header">
+          <h2 class="section-title">입사 후 포부</h2>
+          <p class="section-subtitle">빠르게 적응하고, 팀과 함께 성장하겠습니다.</p>
+        </header>
+
+        <div class="steps" aria-label="성장 로드맵">
+          <article class="step">
+            <h3 class="step-title">초기</h3>
+            <p class="muted">
+              개발 문화와 코딩 컨벤션에 빠르게 적응해 팀의 일원으로서 역할을 다하겠습니다.
+            </p>
+          </article>
+          <article class="step">
+            <h3 class="step-title">단기</h3>
+            <p class="muted">
+              맡은 업무를 성실히 수행하며 비즈니스 도메인 이해도를 높이고, 협업을 통해 개발 실력을 향상시키겠습니다.
+            </p>
+          </article>
+          <article class="step">
+            <h3 class="step-title">중·장기</h3>
+            <p class="muted">
+              기술 리더로 성장해 주니어를 멘토링하고, 새로운 기술 도입과 프로세스 개선에 기여하고 싶습니다. 특히
+              클라우드와 마이크로서비스 아키텍처 전문성을 쌓아 서비스 확장성과 안정성 향상에 기여하겠습니다.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section container" id="footer" aria-label="마무리">
+        <div class="closing">
+          <h2 class="closing-title">함께 성장하며, 사용자에게 진짜 가치를.</h2>
+          <p class="muted">
+            궁극적으로는 귀사와 함께 성장하여 IT 업계에서 인정받는 개발자가 되고, 사용자에게 진정한 가치를 제공하는
+            혁신적인 서비스 개발에 핵심적인 역할을 담당하고 싶습니다.
+          </p>
+          <div class="closing-actions">
+            <button class="btn btn-primary" type="button" data-scroll="#main">위로 올라가기</button>
+            <button class="btn btn-ghost" type="button" id="printPage">PDF로 저장(인쇄)</button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p class="muted small">© <span id="year"></span> Kim Yangsik. Built with HTML/CSS/JS.</p>
+        <div class="footer-links" aria-label="바로가기">
+          <a class="footer-link" href="#motivation">지원 동기</a>
+          <a class="footer-link" href="#experience">경험</a>
+          <a class="footer-link" href="#aspiration">포부</a>
+        </div>
+      </div>
+    </footer>
+
+    <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true" hidden></div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
+
